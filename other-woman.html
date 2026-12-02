@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Other Woman | spywiththelittleeye</title>
+
+<link rel="stylesheet" href="other-woman.css">
+
+<style>
+:root {
+--cream: #f7f0e7;
+--paper: #fffaf3;
+--ink: #30231f;
+--muted: #82736a;
+--wine: #702d40;
+--rose: #b77b83;
+--gold: #b99a61;
+--line: #e5d8ca;
+}
+
+* {
+box-sizing: border-box;
+}
+
+body {
+margin: 0;
+min-height: 100vh;
+background:
+radial-gradient(circle at top left, #ead9d1, transparent 38%),
+var(--cream);
+color: var(--ink);
+font-family: Georgia, "Times New Roman", serif;
+}
+
+button {
+font: inherit;
+cursor: pointer;
+}
+
+.topbar {
+display: flex;
+justify-content: space-between;
+align-items: center;
+gap: 16px;
+padding: 18px 6%;
+border-bottom: 1px solid var(--line);
+background: rgba(255, 250, 243, 0.85);
+}
+
+.brand {
+font-size: 13px;
+letter-spacing: 3px;
+text-transform: uppercase;
+}
+
+.topbar a {
+color: var(--wine);
+text-decoration: none;
+font-size: 14px;
+}
+
+.page {
+width: min(900px, 92%);
+margin: 55px auto;
+}
+
+.eyebrow {
+color: var(--wine);
+font-family: Arial, sans-serif;
+font-size: 11px;
+letter-spacing: 4px;
+text-transform: uppercase;
+}
+
+h1 {
+margin: 12px 0;
+font-size: clamp(42px, 8vw, 76px);
+font-weight: normal;
+line-height: 1;
+}
+
+.subtitle {
+color: var(--muted);
+font-size: 18px;
+font-style: italic;
+}
+
+.case-details {
+display: flex;
+flex-wrap: wrap;
+gap: 12px 25px;
+margin: 28px 0;
+padding: 17px 0;
+border-top: 1px solid var(--line);
+border-bottom: 1px solid var(--line);
+color: var(--muted);
+font-family: Arial, sans-serif;
+font-size: 12px;
+letter-spacing: 1px;
+text-transform: uppercase;
+}
+
+.case-card {
+margin-top: 30px;
+padding: clamp(22px, 5vw, 45px);
+background: var(--paper);
+border: 1px solid var(--line);
+box-shadow: 0 15px 45px rgba(60, 35, 25, 0.07);
+}
+
+.case-card h2 {
+margin-top: 0;
+color: var(--wine);
+font-size: 28px;
+font-weight: normal;
+}
+
+.case-card p {
+color: #554740;
+font-size: 17px;
+line-height: 1.8;
+}
+
+.warning {
+margin-top: 25px;
+padding: 15px 18px;
+border-left: 3px solid var(--gold);
+background: #f3eadc;
+color: #594536;
+font-size: 14px;
+line-height: 1.6;
+}
+
+.primary-button,
+.secondary-button {
+border: none;
+padding: 14px 22px;
+transition: 0.2s ease;
+}
+
+.primary-button {
+margin-top: 20px;
+background: var(--wine);
+color: white;
+}
+
+.primary-button:hover {
+background: #51202f;
+}
+
+.secondary-button {
+background: #eee2d8;
+color: var(--wine);
+}
+
+.secondary-button:hover {
+background: #e4d2c6;
+}
+
+.game-navigation {
+display: flex;
+flex-wrap: wrap;
+gap: 10px;
+margin: 25px 0;
+}
+
+.game-navigation button {
+border: 1px solid var(--line);
+padding: 11px 15px;
+background: var(--paper);
+color: var(--wine);
+font-size: 13px;
+}
+
+#game-container {
+min-height: 200px;
+}
+
+.footer {
+margin: 65px 0 30px;
+color: var(--muted);
+text-align: center;
+font-family: Arial, sans-serif;
+font-size: 11px;
+letter-spacing: 2px;
+text-transform: uppercase;
+}
+
+@media (max-width: 600px) {
+.page {
+margin-top: 35px;
+}
+
+.topbar {
+padding: 15px 5%;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header class="topbar">
+<div class="brand">Spy With The Little Eye</div>
+<a href="../index.html">← Back to Cases</a>
+</header>
+
+<main class="page">
+
+<div class="eyebrow">Private Investigation Files · Case 001</div>
+
+<h1>The Other Woman</h1>
+
+<p class="subtitle">
+Every marriage has secrets. Not every secret is an affair.
+</p>
+
+<div class="case-details">
+<span>Case Status: Open</span>
+<span>Difficulty: Intermediate</span>
+<span>Investigation: Active</span>
+</div>
+
+<section class="case-card">
+<div id="game-container">
+
+<h2>The Case Briefing</h2>
+
+<p>
+Amara never thought she would find herself investigating her own
+marriage. But lately, Jordan has been acting differently.
+</p>
+
+<p>
+The late nights. The unexplained expenses. The sudden need for
+privacy. And then, the photograph.
+</p>
+
+<p>
+A photograph of Jordan standing beside a woman Amara has never seen
+before. It was tucked inside his jacket, folded carefully as if
+someone wanted it kept hidden.
+</p>
+
+<p>
+Amara does not know who she is. Amara does not know what she wants.
+And Amara does not know how long Jordan has been keeping secrets. Amara only knows that she needs to find out the truth. It's your job to Investigate the situation, gather evidence, and determine whether Jordan is being unfaithful or if there is another explanation for his behavior.
+</p>
+
+<div class="warning">
+<strong>Investigator's note:</strong>
+Do not jump to conclusions. Every piece of evidence matters.
+Pay attention to dates, details, and contradictions.
+</div>
+
+<button
+class="primary-button"
+type="button"
+data-action="start"
+>
+Begin Investigation →
+</button>
+
+</div>
+</section>
+
+<nav class="game-navigation" aria-label="Investigation tools">
+<button data-action="back" type="button">
+← Previous Step
+</button>
+
+<button data-action="suspects" type="button">
+Review Suspects
+</button>
+
+<button data-action="evidence" type="button">
+Evidence Locker
+</button>
+</nav>
+
+<div class="footer">
+Trust Nothing · Question Everything
+</div>
+
+</main>
+
+<script src="other-woman.js"></script>
+
+</body>
+</html>
